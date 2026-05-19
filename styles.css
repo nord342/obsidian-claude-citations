@@ -1,0 +1,147 @@
+.cvc-root {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	padding: 8px 10px;
+	gap: 6px;
+}
+
+.cvc-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.cvc-header h3 {
+	margin: 0;
+	font-size: 14px;
+}
+
+.cvc-clear-btn {
+	font-size: 11px;
+	padding: 2px 8px;
+}
+
+.cvc-chat {
+	flex: 1;
+	overflow-y: auto;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 6px;
+	padding: 8px;
+	background: var(--background-secondary);
+}
+
+.cvc-empty {
+	text-align: center;
+	color: var(--text-muted);
+	margin-top: 24px;
+}
+
+.cvc-empty-sub {
+	font-size: 12px;
+	max-width: 280px;
+	margin: 6px auto 0;
+}
+
+.cvc-turn {
+	margin-bottom: 14px;
+}
+
+.cvc-role {
+	font-size: 11px;
+	font-weight: 600;
+	color: var(--text-muted);
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	margin-bottom: 4px;
+}
+
+.cvc-user .cvc-body {
+	background: var(--background-primary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 6px;
+	padding: 6px 10px;
+	white-space: pre-wrap;
+	word-wrap: break-word;
+}
+
+.cvc-assistant .cvc-body {
+	background: transparent;
+	white-space: pre-wrap;
+	word-wrap: break-word;
+	line-height: 1.5;
+}
+
+.cvc-body.cvc-error {
+	color: var(--text-error);
+	background: var(--background-modifier-error);
+	padding: 6px 10px;
+	border-radius: 6px;
+	white-space: pre-wrap;
+}
+
+.cvc-cite {
+	display: inline;
+	margin: 0 2px;
+	padding: 0 6px;
+	font-size: 11px;
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+	border-radius: 8px;
+	cursor: pointer;
+	text-decoration: none;
+	vertical-align: baseline;
+	white-space: nowrap;
+}
+
+.cvc-cite:hover {
+	opacity: 0.85;
+	text-decoration: none;
+}
+
+.cvc-sources {
+	margin-top: 8px;
+	padding: 6px 10px;
+	border-top: 1px dashed var(--background-modifier-border);
+	font-size: 12px;
+}
+
+.cvc-sources-label {
+	color: var(--text-muted);
+	margin-bottom: 4px;
+}
+
+.cvc-sources ul {
+	margin: 0;
+	padding-left: 18px;
+}
+
+.cvc-source-link {
+	cursor: pointer;
+	color: var(--text-accent);
+}
+
+.cvc-status {
+	font-size: 11px;
+	color: var(--text-muted);
+	min-height: 14px;
+}
+
+.cvc-input-wrap {
+	display: flex;
+	gap: 6px;
+	align-items: stretch;
+}
+
+.cvc-input {
+	flex: 1;
+	resize: vertical;
+	min-height: 56px;
+	font-family: inherit;
+	font-size: 13px;
+	padding: 6px 8px;
+}
+
+.cvc-send-btn {
+	min-width: 70px;
+}

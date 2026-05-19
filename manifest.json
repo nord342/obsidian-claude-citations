@@ -1,0 +1,10 @@
+{
+  "id": "claude-vault-citations",
+  "name": "Claude Vault Citations",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Ask questions about your vault and get answers with verified citations to the exact notes and passages, powered by Claude's native Citations API.",
+  "author": "nord342",
+  "authorUrl": "https://github.com/nord342",
+  "isDesktopOnly": false
+}

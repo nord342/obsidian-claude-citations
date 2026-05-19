@@ -1,0 +1,30 @@
+{
+  "name": "obsidian-claude-vault-citations",
+  "version": "1.0.0",
+  "description": "Ask questions about your vault, get answers with verified citations to the exact notes and passages.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production",
+    "version": "node version-bump.mjs && git add manifest.json versions.json"
+  },
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "claude",
+    "anthropic",
+    "citations",
+    "rag",
+    "ai"
+  ],
+  "author": "nord342",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^16.18.0",
+    "builtin-modules": "3.3.0",
+    "esbuild": "0.17.19",
+    "obsidian": "1.4.11",
+    "tslib": "2.6.2",
+    "typescript": "4.7.4"
+  }
+}
