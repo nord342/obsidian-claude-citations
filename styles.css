@@ -145,3 +145,7 @@
 .cvc-send-btn {
 	min-width: 70px;
 }
+
+.cvc-system-prompt {
+	width: 100%;
+}

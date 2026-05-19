@@ -135,7 +135,7 @@ export class CVCSettingTab extends PluginSettingTab {
 					await this.plugin.saveSettings();
 				});
 				t.inputEl.rows = 4;
-				t.inputEl.style.width = "100%";
+				t.inputEl.addClass("cvc-system-prompt");
 			});
 	}
 }
